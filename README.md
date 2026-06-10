@@ -13,6 +13,13 @@
 - データ可視化
 - PowerPoint
 
+## ファイル構成
+
+- `rice_price_analysis.R`: 決定木モデルを作成し、分析結果を表示するRスクリプト
+- `rice_price_data.csv`: 令和2年2月から令和7年5月までの分析用データ
+- `rice_price_analysis_presentation.pptx`: 発表用スライド
+- `rice_price_analysis_presentation.pdf`: 発表用スライドのPDF版
+
 ## 作った背景
 
 ニュースでコメの価格高騰を目にする機会が増え、価格がどのような要因で変動しているのかを自分でデータ分析して確かめたいと思ったことがきっかけです。特に、天候や市場流通量、物価上昇など複数の要因が価格にどう関係しているのかに興味を持ちました。

@@ -1,5 +1,5 @@
 library(rpart)
-rice_data = read.csv("rise.csv", header = T)
+rice_data = read.csv("rice_price_data.csv", header = T)
 model = rpart(price ~ ., data = rice_data, method = "anova")
 plot(model,uniform = T,branch = 0.6, margin = 0.1)
 print(model)
