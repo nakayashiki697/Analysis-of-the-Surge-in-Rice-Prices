@@ -1,0 +1,11 @@
+# Office temporary lock files
+~$*
+
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+
+# OS metadata
+.DS_Store
+Thumbs.db
